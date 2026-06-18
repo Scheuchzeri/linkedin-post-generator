@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm --version)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/nodejs\")",
+      "Bash(node src/server.js)",
+      "Bash(curl -s http://localhost:3001/health)",
+      "Bash(curl -s -X POST http://localhost:3001/api/generate -H 'Content-Type: application/json' -d '{\"topic\": \"The importance of taking breaks during the workday\"}')",
+      "Bash(npm create *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173)",
+      "Bash(curl -s -X POST http://localhost:5173/api/generate -H 'Content-Type: application/json' -d '{\"topic\": \"Why curiosity is the most underrated professional skill\"}')",
+      "Bash(npx tsc *)",
+      "Bash(node -e \"const d=JSON.parse\\(require\\('fs'\\).readFileSync\\('/dev/stdin','utf8'\\)\\); console.log\\('POST:', d.post, '\\\\nHASHTAGS:', d.hashtags?.length, 'tags'\\)\")",
+      "Bash(npx kill-port *)",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(curl -s -X POST http://localhost:3001/api/generate -H 'Content-Type: application/json' -d '{\"topic\":\"Taking breaks at work\",\"tone\":5,\"hashtags\":5,\"emojis\":5,\"length\":1}')",
+      "Bash(curl -s -X POST http://localhost:3001/api/generate -H 'Content-Type: application/json' -d '{\"topic\":\"Taking breaks at work\",\"tone\":1,\"hashtags\":1,\"emojis\":1,\"length\":5}')",
+      "WebSearch",
+      "WebFetch(domain:caniuse.com)",
+      "WebFetch(domain:www.linkedin.com)",
+      "WebFetch(domain:developer.twitter.com)",
+      "WebFetch(domain:docs.x.com)",
+      "WebFetch(domain:en.wikipedia.org)",
+      "Bash(node -e ' *)",
+      "Bash(grep *)"
+    ]
+  }
+}
